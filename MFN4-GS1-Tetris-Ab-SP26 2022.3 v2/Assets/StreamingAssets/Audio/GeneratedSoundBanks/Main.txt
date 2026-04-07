@@ -1,0 +1,97 @@
+Event	ID	Name			Wwise Object Path	Notes
+	104485862	move_left			\Default Work Unit\move_left	
+	788884573	Stop			\Default Work Unit\Stop	
+	1281810935	Start			\Default Work Unit\Start	
+	1302771492	rotate			\Default Work Unit\rotate	
+	1434329938	hard_drop			\Default Work Unit\hard_drop	
+	2120227613	move_down			\Default Work Unit\move_down	
+	2156988709	move_right			\Default Work Unit\move_right	
+	3092587493	pause			\Default Work Unit\pause	
+	3412868374	unpause			\Default Work Unit\unpause	
+	3736098925	level_complete			\Default Work Unit\level_complete	
+	4262211538	line_cleared			\Default Work Unit\line_cleared	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	1217496515	LineMultiple			\TNM-sp24\LineMultiple	
+	3306375003	Lines_Cleared			\TNM-sp24\Lines_Cleared	
+
+Switch	ID	Name	Switch Group			Notes
+	1980385096	LM_03	LineMultiple			
+	1980385097	LM_02	LineMultiple			
+	1980385098	LM_01	LineMultiple			
+	1980385103	LM_04	LineMultiple			
+	4181236000	LC_3	Lines_Cleared			
+	4181236001	LC_2	Lines_Cleared			
+	4181236002	LC_1	Lines_Cleared			
+	4181236003	LC_0	Lines_Cleared			
+	4181236007	LC_4	Lines_Cleared			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	89505537	Gameplay			\Default Work Unit\Gameplay	
+
+State	ID	Name	State Group			Notes
+	89505537	Gameplay	Gameplay			
+	94054856	Completed	Gameplay			
+	748895195	None	Gameplay			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1201445347	PauseFilter			\TNM_SP24\PauseFilter	
+	1763793220	Line_Cleared_Multi			\TNM_SP24\Line_Cleared_Multi	
+	4262211538	Line_Cleared			\TNM_SP24\Line_Cleared	
+
+Trigger	ID	Name			Wwise Object Path	Notes
+	104485862	move_left			\TNM-SP24\move_left	
+	1302771492	rotate			\TNM-SP24\rotate	
+	1434329938	hard_drop			\TNM-SP24\hard_drop	
+	2120227613	move_down			\TNM-SP24\move_down	
+	2156988709	move_right			\TNM-SP24\move_right	
+	4262211538	line_cleared			\TNM-SP24\line_cleared	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	1482614907	Effected Sounds			\Default Work Unit\Master Audio Bus\Effected Sounds	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1431265797	Monsterize	Wwise Pitch Shifter			
+	2038996943	Plate_Sizzle	Wwise RoomVerb			
+	2258521792	Brick_Wall_Minus_1dB_Peak_Slow_Release	Wwise Peak Limiter			
+	3369903790	Pause_EQ	Wwise Parametric EQ			
+	4180247629	New_Wwise_Parametric_EQ	Wwise Parametric EQ			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	25578309	ds_kick_big_amb	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\ds_kick_big_amb -01_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Hard-Drop\ds_kick_big_amb		53068
+	67253448	Rhodes	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\MFN4-SP24-TET-Rhodes-Chord-03_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		47111
+	80616652	04 Bouncy Piano	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-PianoBouncy-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\04 Bouncy Piano		782255
+	95856706	Line Down	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\PM_POS_FUJI_MKH8040_49 Camera, shutter speed, dial, rotary_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Move-Down\Line Down		14060
+	100565543	05 Pia Bass	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-PiaBass-01_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\05 Pia Bass		938023
+	107934075	Rhodes	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\MFN4-SP24-TET-Rhodes-Chord-02_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		35465
+	169611506	06B Perc Burlap	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-Burlap-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\06B Perc Burlap		983047
+	181340660	01-Tune	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-Main-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\01-Tune		871191
+	220490812	1	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\ds_china_F75D2795.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\1		55515
+	308689948	06B Perc Burlap	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-Burlap_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\06B Perc Burlap		986313
+	333113516	01	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-Layer01-Tune_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Win\Win Intro v2\01		884356
+	371482060	03 Mallet Motor	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris Mallet-Motor_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\03 Mallet Motor		375611
+	433485277	01	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-Win Loop-1beat-124bpm-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Win\Win Loop v2\01		1417015
+	456908891	07 Pia Chords A	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-Pia Chords A_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\07 Pia Chords A		962367
+	475692967	Vox Samples	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\SFX-TET-LineClear4-rev2-01_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\LinesCleared\Vox Samples		112437
+	576839840	Rhodes	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\MFN4-SP24-TET-Rhodes-Chord-01_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		33455
+	586275772	06A Sticky Perc	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-StickPrc-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\06A Sticky Perc		1096491
+	637470837	05 Pia Bass	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-PiaBass-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\05 Pia Bass		949069
+	641871783	06B Perc - Denim	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-Denim_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\06B Perc - Denim		1140807
+	683420123	01-Tune	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris Main 124bpm_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\01-Tune		389229
+	697500728	02 - Pad	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris Pad_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\02 - Pad		368249
+	713080855	01	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-Win Intro-2beats-124bpm-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Win\Win Intro v2\01		315189
+	728096959	04 Bouncy Piano	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-Piano_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\04 Bouncy Piano		914690
+	740054120	02 - Pad	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-Pad-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\02 - Pad		853472
+	777821603	2	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\ds_china_768F6B4B.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\2		76118
+	829789034	Marimba_p_G3	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\Marimba_p_G3_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Stinger-Move-Left\Marimba_p_G3		57852
+	862538718	06B Perc - Denim	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-Denim-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\06B Perc - Denim		1140226
+	901192401	Rhodes	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\MFN4-SP24-TET-Rhodes-Chord-04_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		47871
+	945585765	Marimba_p_G3	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\Marimba_p_C3_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Stinger-Move-Left\Marimba_p_G3		60544
+	948428811	3	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\ds_china_CDD85ACE.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\3		79723
+	950500140	07 Pia Chords B	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris new-Pia Chords B_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\07 Pia Chords B		845660
+	961438204	Vox Samples	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\SFX-Tet-LineClear-rev_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\LinesCleared\Vox Samples		391522
+	969611479	4	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Stingers\ds_china_FFE1D6BF.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\4		139189
+	982761123	06A Sticky Perc	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Music Layers\Tetris Perc_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\06A Sticky Perc		523950
+	1043704910	03 Mallet Motor	Y:\MyDocuments\SP25\MFN-TNM-GS1-SP25\MFN4-Tetris-CK-SP25\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\TET-MalletMotor-124bpm-1beat-v1_0BB1FEB4.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop-v2\03 Mallet Motor		887352
+

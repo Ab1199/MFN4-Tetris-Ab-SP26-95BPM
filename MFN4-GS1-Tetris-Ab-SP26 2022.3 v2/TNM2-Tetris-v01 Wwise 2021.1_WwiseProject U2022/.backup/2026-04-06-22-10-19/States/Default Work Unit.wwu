@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{FA73C7E8-E51F-468D-86BD-45AA517DCF9C}" SchemaVersion="103">
+	<States>
+		<WorkUnit Name="Default Work Unit" ID="{FA73C7E8-E51F-468D-86BD-45AA517DCF9C}" PersistMode="Standalone">
+			<ChildrenList>
+				<StateGroup Name="Gameplay" ID="{B3A30D2D-B346-4FA7-875D-D0343C182277}">
+					<PropertyList>
+						<Property Name="DefaultTransitionTime" Type="Real64" Value="0.1"/>
+					</PropertyList>
+					<ChildrenList>
+						<State Name="None" ID="{B3B080D9-94F1-43BA-8395-9A774FD10D91}"/>
+						<State Name="Gameplay" ID="{FFDA5022-6FC5-487C-A224-E80DDC233D12}"/>
+						<State Name="Completed" ID="{B601DECA-448C-4028-9D9B-0C04DD672082}"/>
+					</ChildrenList>
+				</StateGroup>
+			</ChildrenList>
+		</WorkUnit>
+	</States>
+</WwiseDocument>

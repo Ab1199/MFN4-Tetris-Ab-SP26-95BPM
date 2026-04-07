@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ProjectInfo>
+	<Project Name="TNM2-Tetris-v01 Wwise 2021.1_WwiseProject" GUID="{3DF325E2-CBFA-475C-B15F-8C8ACE4B43DD}" Generator="2025.1.6.9117"/>
+	<CacheRoot>../.cache</CacheRoot>
+	<Platforms>
+		<Platform Name="Mac" GUID="{1617291E-C404-4358-9D8F-148E7378A1FC}" BasePlatform="Mac" BasePlatformGUID="{9C6217D5-DD11-4795-87C1-6CE02853C540}" Path="Mac"/>
+		<Platform Name="Windows" GUID="{B5C7526B-D6A2-46C7-8F82-F89557204791}" BasePlatform="Windows" BasePlatformGUID="{6E0CB257-C6C8-4C5C-8366-2740DFC441EB}" Path="Windows"/>
+	</Platforms>
+	<Languages>
+		<Language Name="English(US)" Id="684519430" GUID="{D79458A4-4E26-4F1B-BFFA-DA4E4991F99F}" Default="true" UseAsStandIn="true"/>
+	</Languages>
+	<FileHash>{E61DA313-252C-A3DA-2F44-E90633AD4F1B}</FileHash>
+</ProjectInfo>

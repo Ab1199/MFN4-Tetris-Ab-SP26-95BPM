@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{96363FB5-4C64-4ED0-B384-97945C583C1D}" SchemaVersion="103">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{96363FB5-4C64-4ED0-B384-97945C583C1D}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{066E3E99-F56C-4E73-A85A-FD9A86E96613}">
+					<ObjectInclusionList>
+						<ObjectRef Name="New_Wwise_Parametric_EQ" ID="{8ABFFC7E-D886-40C3-A234-13914403D8D5}" WorkUnitID="{66BF46BA-58A8-4B7A-894A-9E31FBB17C55}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{82BC88E8-146F-4D92-8023-85012E91927C}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="level_complete" ID="{4B360B52-60EF-455C-A657-13AC104791EA}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Pause_EQ" ID="{3CDBF9C3-54AD-4585-A835-87FF8587AF2E}" WorkUnitID="{66BF46BA-58A8-4B7A-894A-9E31FBB17C55}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="line_cleared" ID="{0AFF0EB6-489F-45DC-8FA7-EB0226A2D880}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stinger-Hard-Drop" ID="{9AD3772C-B11D-45EB-9F9C-40A34E0C932A}" WorkUnitID="{860B336D-F4BA-4F1B-A094-4DB66070F333}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="pause" ID="{8501870D-C856-4605-9BF1-F2A9994A7387}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="move_down" ID="{71BDDE0C-4510-46AB-A7D6-04A71DC5AEB2}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="unpause" ID="{3283A646-4620-48A1-AFB1-7892C24BD741}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="hard_drop" ID="{AFF9E2DF-65EF-4962-BFA7-3ADB7DBFD7BF}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Start" ID="{80A416E9-5BFB-4B7B-92B3-9145A5E8D5BD}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Stop" ID="{B73C6195-21FA-4BBD-AAD8-3465BF01D0FD}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="move_right" ID="{5670271D-0C28-4C23-B52F-F290DB36B188}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="rotate" ID="{F4B5EF63-30BF-4D37-80D9-2E90EF664E62}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="move_left" ID="{D11AD166-E8F3-4F20-AF39-A3986332EBDD}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Effected Sounds" ID="{568C1DD5-BF4A-4FDD-8EA1-E0BCB3773259}" WorkUnitID="{82BC88E8-146F-4D92-8023-85012E91927C}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

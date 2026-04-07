@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SoundBanksInfo Platform="Mac" BasePlatform="Mac" SchemaVersion="16" SoundBankVersion="172">
+	<RootPaths>
+		<ProjectRoot>../..</ProjectRoot>
+		<SourceFilesRoot>../../.cache</SourceFilesRoot>
+		<SoundBanksRoot>.</SoundBanksRoot>
+		<ExternalSourcesInputFile></ExternalSourcesInputFile>
+		<ExternalSourcesOutputRoot>.</ExternalSourcesOutputRoot>
+	</RootPaths>
+	<DialogueEvents/>
+	<SoundBanks>
+		<SoundBank Id="1355168291" Type="User" Language="SFX" Hash="{B2640D86-BAA6-4B9D-5765-0B380F16891E}">
+			<ObjectPath>Init</ObjectPath>
+			<ShortName>Init</ShortName>
+			<Path>Init.bnk</Path>
+			<Plugins>
+				<ShareSets>
+					<Plugin Id="1431265797" Name="Monsterize" ObjectPath="\Effects\Factory Effects\Pitch Shifter\Transpose\Monsterize" LibName="Wwise Pitch Shifter" LibId="8912899"/>
+					<Plugin Id="2038996943" Name="Plate_Sizzle" ObjectPath="\Effects\Factory Effects\Wwise RoomVerb\Plates\Plate_Sizzle" LibName="Wwise RoomVerb" LibId="7733251"/>
+					<Plugin Id="2258521792" Name="Brick_Wall_Minus_1dB_Peak_Slow_Release" ObjectPath="\Effects\Factory Effects\Wwise Peak Limiter\Brick_Wall_Minus_1dB_Peak_Slow_Release" LibName="Wwise Peak Limiter" LibId="7208963"/>
+					<Plugin Id="3369903790" Name="Pause_EQ" ObjectPath="\Effects\Default Work Unit\Pause_EQ" LibName="Wwise Parametric EQ" LibId="6881283"/>
+				</ShareSets>
+				<AudioDevices>
+					<Plugin Id="2317455096" Name="No_Output" ObjectPath="\Devices\Default Work Unit\No_Output" LibName="No Output" LibId="11862023"/>
+					<Plugin Id="3859886410" Name="System" ObjectPath="\Devices\Default Work Unit\System" LibName="System" LibId="11403271"/>
+				</AudioDevices>
+			</Plugins>
+			<Busses>
+				<Bus Id="1482614907" Name="Effected Sounds" ObjectPath="\Busses\Default Work Unit\Master Audio Bus\Effected Sounds">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="1431265797"/>
+							<PluginRef Id="2038996943"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Busses\Default Work Unit\Master Audio Bus">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2258521792"/>
+							<PluginRef Id="3369903790"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="1201445347" Name="PauseFilter" ObjectPath="\Game Parameters\TNM_SP24\PauseFilter"/>
+				<GameParameter Id="1763793220" Name="Line_Cleared_Multi" ObjectPath="\Game Parameters\TNM_SP24\Line_Cleared_Multi"/>
+				<GameParameter Id="4262211538" Name="Line_Cleared" ObjectPath="\Game Parameters\TNM_SP24\Line_Cleared"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="89505537" Name="Gameplay" ObjectPath="\States\Default Work Unit\Gameplay">
+					<States>
+						<State Id="89505537" Name="Gameplay" ObjectPath="\States\Default Work Unit\Gameplay\Gameplay"/>
+						<State Id="94054856" Name="Completed" ObjectPath="\States\Default Work Unit\Gameplay\Completed"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\Gameplay\None"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="1217496515" Name="LineMultiple" ObjectPath="\Switches\TNM-sp24\LineMultiple">
+					<GameParameterRef Id="1763793220"/>
+					<Switches>
+						<Switch Id="1980385096" Name="LM_03" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_03"/>
+						<Switch Id="1980385097" Name="LM_02" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_02"/>
+						<Switch Id="1980385098" Name="LM_01" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_01"/>
+						<Switch Id="1980385103" Name="LM_04" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_04"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="3306375003" Name="Lines_Cleared" ObjectPath="\Switches\TNM-sp24\Lines_Cleared">
+					<GameParameterRef Id="4262211538"/>
+					<Switches>
+						<Switch Id="4181236000" Name="LC_3" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_3"/>
+						<Switch Id="4181236001" Name="LC_2" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_2"/>
+						<Switch Id="4181236002" Name="LC_1" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_1"/>
+						<Switch Id="4181236003" Name="LC_0" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_0"/>
+						<Switch Id="4181236007" Name="LC_4" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_4"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+		</SoundBank>
+		<SoundBank Id="3161908922" Type="User" Language="SFX" Hash="{F5BB9BB0-B3D0-549B-AE12-4FEA4E701D2A}">
+			<ObjectPath>\SoundBanks\Default Work Unit\Main</ObjectPath>
+			<ShortName>Main</ShortName>
+			<Path>Main.bnk</Path>
+			<Media>
+				<File Id="98025499" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Right&amp;Left-95bpm-v01.wav</ShortName>
+					<CachePath>0C/{0C61569F-5A3D-A1B0-0994-F48428172F9D}.wem</CachePath>
+				</File>
+				<File Id="100565543" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-PiaBass-01.wav</ShortName>
+					<CachePath>24/{243DE5B5-21B3-91AC-8741-6B66C885282C}.wem</CachePath>
+				</File>
+				<File Id="147354166" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-LineClear1-95bpm-v01.wav</ShortName>
+					<CachePath>E9/{E96369FE-9686-D309-A28F-38970314E90E}.wem</CachePath>
+				</File>
+				<File Id="164228589" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-MainLoop-95bpm-v01.wav</ShortName>
+					<CachePath>DC/{DC58C4E6-BA06-EE39-7ADD-B303A566A208}.wem</CachePath>
+				</File>
+				<File Id="171790908" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Layer2-95bpm-v01.wav</ShortName>
+					<CachePath>0B/{0BBA4592-96B8-71AD-0A70-4C635FF4C8F3}.wem</CachePath>
+				</File>
+				<File Id="220490812" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Stingers\ds_china.wav</ShortName>
+					<CachePath>76/{76A2E9A0-75F3-DC78-5403-2509486E1D2E}.wem</CachePath>
+				</File>
+				<File Id="225025945" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-HardDrop-95bpm-v01.wav</ShortName>
+					<CachePath>0E/{0E2EF0A2-01CB-21F7-77FA-79C884433C9B}.wem</CachePath>
+				</File>
+				<File Id="301753419" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-LineClear3-95bpm-v01.wav</ShortName>
+					<CachePath>8E/{8E2FCBCA-FBE0-A030-1F95-FDB48B6CB300}.wem</CachePath>
+				</File>
+				<File Id="308689948" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-Burlap.wav</ShortName>
+					<CachePath>B7/{B7441E6B-0A1A-2F37-1C73-739F291AC031}.wem</CachePath>
+				</File>
+				<File Id="333113516" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-Layer01-Tune.wav</ShortName>
+					<CachePath>9B/{9BDA7326-318E-531E-6AF3-08CCC481CCFB}.wem</CachePath>
+				</File>
+				<File Id="337488364" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Rotate2-95bpm-v01.wav</ShortName>
+					<CachePath>D5/{D56A628E-8F0C-7B6C-8D09-0D35486B4D17}.wem</CachePath>
+				</File>
+				<File Id="371482060" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris Mallet-Motor.wav</ShortName>
+					<CachePath>7B/{7B6608A5-3444-668D-C3FF-2F5F511CA120}.wem</CachePath>
+				</File>
+				<File Id="441225545" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Victory-95bpm-v01.wav</ShortName>
+					<CachePath>DD/{DDEB1BDA-580D-40E1-5064-F7E97EBDCE3B}.wem</CachePath>
+				</File>
+				<File Id="456908891" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-Pia Chords A.wav</ShortName>
+					<CachePath>01/{016F8B09-F560-A941-9393-31334AD6E123}.wem</CachePath>
+				</File>
+				<File Id="464765837" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Rotate3-95bpm-v01.wav</ShortName>
+					<CachePath>89/{89390756-0366-D1F5-92E8-947717B06FF4}.wem</CachePath>
+				</File>
+				<File Id="525715025" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Rotate4-95bpm-v01.wav</ShortName>
+					<CachePath>9C/{9C5601BC-8913-5D81-B783-274EEBC1AA4B}.wem</CachePath>
+				</File>
+				<File Id="593842645" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-LineClear4-95bpm-v01.wav</ShortName>
+					<CachePath>41/{4142877A-2CBB-2CE7-0AC3-1E1C11579465}.wem</CachePath>
+				</File>
+				<File Id="641871783" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-Denim.wav</ShortName>
+					<CachePath>0D/{0D65EF48-7D19-92C4-7641-96AA5AB69016}.wem</CachePath>
+				</File>
+				<File Id="669727401" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Layer3-95bpm-v01.wav</ShortName>
+					<CachePath>41/{41770C22-44A8-56E2-9282-0DBD2A4DAEFA}.wem</CachePath>
+				</File>
+				<File Id="683420123" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris Main 124bpm.wav</ShortName>
+					<CachePath>26/{26E5F217-2631-E82D-54F5-4EB9BC1897CC}.wem</CachePath>
+				</File>
+				<File Id="697500728" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris Pad.wav</ShortName>
+					<CachePath>3F/{3F604F25-2D40-F8A3-84C4-7D358648D2BE}.wem</CachePath>
+				</File>
+				<File Id="700173289" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Layer1-95bpm-v01.wav</ShortName>
+					<CachePath>DE/{DE11D687-145E-5D78-06FF-E5B3452FAADD}.wem</CachePath>
+				</File>
+				<File Id="728096959" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-Piano.wav</ShortName>
+					<CachePath>93/{933DF6F1-B499-506C-906E-4E76A9BE2BDE}.wem</CachePath>
+				</File>
+				<File Id="730722411" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Intro-95bpm-v01.wav</ShortName>
+					<CachePath>4A/{4A4BAA72-2CD8-68F2-82A8-995A1C1FF3DA}.wem</CachePath>
+				</File>
+				<File Id="777821603" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Stingers\ds_china.wav</ShortName>
+					<CachePath>D1/{D1BCF47D-CF14-FEF3-8882-44C6BA21C13A}.wem</CachePath>
+				</File>
+				<File Id="833964323" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Rotate1-95bpm-v01.wav</ShortName>
+					<CachePath>1B/{1BA64845-87DE-D2C7-5CAF-00BF321C0BDB}.wem</CachePath>
+				</File>
+				<File Id="889781194" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Layer4-95bpm-v01.wav</ShortName>
+					<CachePath>23/{23D1E20E-C8A9-199D-419B-6758D080B7C8}.wem</CachePath>
+				</File>
+				<File Id="901222953" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-LineClear2-95bpm-v01.wav</ShortName>
+					<CachePath>EB/{EBCD23A5-D9FC-E2FF-431D-8A3D9407F43E}.wem</CachePath>
+				</File>
+				<File Id="918608989" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Down-95bpm-v01.wav</ShortName>
+					<CachePath>BD/{BD11301A-F3F3-9098-EC63-4C83470F5213}.wem</CachePath>
+				</File>
+				<File Id="948428811" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Stingers\ds_china.wav</ShortName>
+					<CachePath>7E/{7EC57967-8868-A60A-FF49-062056FDC02B}.wem</CachePath>
+				</File>
+				<File Id="950500140" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris new-Pia Chords B.wav</ShortName>
+					<CachePath>6F/{6F1CD39D-D23F-0181-6652-8F3265416C6E}.wem</CachePath>
+				</File>
+				<File Id="969611479" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Stingers\ds_china.wav</ShortName>
+					<CachePath>82/{828BEF92-8391-4944-774F-F50DA58C70E4}.wem</CachePath>
+				</File>
+				<File Id="982761123" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>Music Layers\Tetris Perc.wav</ShortName>
+					<CachePath>AA/{AA140668-7630-4D8C-6B5D-C79C5812F25A}.wem</CachePath>
+				</File>
+				<File Id="1028996743" Language="SFX" Streaming="false" Location="Memory">
+					<ShortName>MFN4-Tetrix-Ab-Layer5-95bpm-v01.wav</ShortName>
+					<CachePath>AD/{AD611E73-71B5-4A80-FC9C-3DAE9EA5E01C}.wem</CachePath>
+				</File>
+			</Media>
+			<Plugins>
+				<ShareSets>
+					<Plugin Id="1431265797" Name="Monsterize" ObjectPath="\Effects\Factory Effects\Pitch Shifter\Transpose\Monsterize" LibName="Wwise Pitch Shifter" LibId="8912899"/>
+					<Plugin Id="2038996943" Name="Plate_Sizzle" ObjectPath="\Effects\Factory Effects\Wwise RoomVerb\Plates\Plate_Sizzle" LibName="Wwise RoomVerb" LibId="7733251"/>
+					<Plugin Id="2258521792" Name="Brick_Wall_Minus_1dB_Peak_Slow_Release" ObjectPath="\Effects\Factory Effects\Wwise Peak Limiter\Brick_Wall_Minus_1dB_Peak_Slow_Release" LibName="Wwise Peak Limiter" LibId="7208963"/>
+					<Plugin Id="3369903790" Name="Pause_EQ" ObjectPath="\Effects\Default Work Unit\Pause_EQ" LibName="Wwise Parametric EQ" LibId="6881283"/>
+					<Plugin Id="4180247629" Name="New_Wwise_Parametric_EQ" ObjectPath="\Effects\Default Work Unit\New_Wwise_Parametric_EQ" LibName="Wwise Parametric EQ" LibId="6881283"/>
+				</ShareSets>
+			</Plugins>
+			<Events>
+				<Event Id="1434329938" Name="hard_drop" ObjectPath="\Events\Default Work Unit\hard_drop" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionTrigger>
+						<ActionTriggerEntry Id="1434329938" Name="hard_drop" ObjectPath="\Triggers\TNM-SP24\hard_drop"/>
+					</ActionTrigger>
+				</Event>
+				<Event Id="3736098925" Name="level_complete" ObjectPath="\Events\Default Work Unit\level_complete" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="89505537" Id="94054856" Name="Completed" ObjectPath="\States\Default Work Unit\Gameplay\Completed"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="4262211538" Name="line_cleared" ObjectPath="\Events\Default Work Unit\line_cleared" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="1217496515" Id="1980385098" Default="true"/>
+							<MediaRefs>
+								<MediaRef Id="220490812"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="1217496515" Id="1980385096"/>
+							<MediaRefs>
+								<MediaRef Id="948428811"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="1217496515" Id="1980385103"/>
+							<MediaRefs>
+								<MediaRef Id="969611479"/>
+							</MediaRefs>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="Switch" GroupId="1217496515" Id="1980385097"/>
+							<MediaRefs>
+								<MediaRef Id="777821603"/>
+							</MediaRefs>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionTrigger>
+						<ActionTriggerEntry Id="4262211538" Name="line_cleared" ObjectPath="\Triggers\TNM-SP24\line_cleared"/>
+					</ActionTrigger>
+				</Event>
+				<Event Id="2120227613" Name="move_down" ObjectPath="\Events\Default Work Unit\move_down" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionTrigger>
+						<ActionTriggerEntry Id="2120227613" Name="move_down" ObjectPath="\Triggers\TNM-SP24\move_down"/>
+					</ActionTrigger>
+				</Event>
+				<Event Id="104485862" Name="move_left" ObjectPath="\Events\Default Work Unit\move_left" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionTrigger>
+						<ActionTriggerEntry Id="104485862" Name="move_left" ObjectPath="\Triggers\TNM-SP24\move_left"/>
+					</ActionTrigger>
+				</Event>
+				<Event Id="2156988709" Name="move_right" ObjectPath="\Events\Default Work Unit\move_right" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionTrigger>
+						<ActionTriggerEntry Id="2156988709" Name="move_right" ObjectPath="\Triggers\TNM-SP24\move_right"/>
+					</ActionTrigger>
+				</Event>
+				<Event Id="3092587493" Name="pause" ObjectPath="\Events\Default Work Unit\pause" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="1302771492" Name="rotate" ObjectPath="\Events\Default Work Unit\rotate" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0">
+					<ActionTrigger>
+						<ActionTriggerEntry Id="1302771492" Name="rotate" ObjectPath="\Triggers\TNM-SP24\rotate"/>
+					</ActionTrigger>
+				</Event>
+				<Event Id="1281810935" Name="Start" ObjectPath="\Events\Default Work Unit\Start" DurationType="Infinite">
+					<SwitchContainers>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="0"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="100565543"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="164228589"/>
+										<MediaRef Id="171790908"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="308689948"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="371482060"/>
+										<MediaRef Id="456908891"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="641871783"/>
+										<MediaRef Id="669727401"/>
+										<MediaRef Id="683420123"/>
+										<MediaRef Id="697500728"/>
+										<MediaRef Id="700173289"/>
+										<MediaRef Id="728096959"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="889781194"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+										<MediaRef Id="950500140"/>
+										<MediaRef Id="982761123"/>
+										<MediaRef Id="1028996743"/>
+									</MediaRefs>
+									<PluginRefs>
+										<ShareSets>
+											<PluginRef Id="4180247629"/>
+										</ShareSets>
+									</PluginRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="4181236007"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="100565543"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="164228589"/>
+										<MediaRef Id="171790908"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="308689948"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="371482060"/>
+										<MediaRef Id="456908891"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="641871783"/>
+										<MediaRef Id="669727401"/>
+										<MediaRef Id="683420123"/>
+										<MediaRef Id="697500728"/>
+										<MediaRef Id="700173289"/>
+										<MediaRef Id="728096959"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="889781194"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+										<MediaRef Id="950500140"/>
+										<MediaRef Id="982761123"/>
+										<MediaRef Id="1028996743"/>
+									</MediaRefs>
+									<PluginRefs>
+										<ShareSets>
+											<PluginRef Id="4180247629"/>
+										</ShareSets>
+									</PluginRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="4181236003"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="100565543"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="164228589"/>
+										<MediaRef Id="171790908"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="308689948"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="371482060"/>
+										<MediaRef Id="456908891"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="641871783"/>
+										<MediaRef Id="669727401"/>
+										<MediaRef Id="683420123"/>
+										<MediaRef Id="697500728"/>
+										<MediaRef Id="700173289"/>
+										<MediaRef Id="728096959"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="889781194"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+										<MediaRef Id="950500140"/>
+										<MediaRef Id="982761123"/>
+										<MediaRef Id="1028996743"/>
+									</MediaRefs>
+									<PluginRefs>
+										<ShareSets>
+											<PluginRef Id="4180247629"/>
+										</ShareSets>
+									</PluginRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="4181236002"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="100565543"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="164228589"/>
+										<MediaRef Id="171790908"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="308689948"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="371482060"/>
+										<MediaRef Id="456908891"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="641871783"/>
+										<MediaRef Id="669727401"/>
+										<MediaRef Id="683420123"/>
+										<MediaRef Id="697500728"/>
+										<MediaRef Id="700173289"/>
+										<MediaRef Id="728096959"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="889781194"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+										<MediaRef Id="950500140"/>
+										<MediaRef Id="982761123"/>
+										<MediaRef Id="1028996743"/>
+									</MediaRefs>
+									<PluginRefs>
+										<ShareSets>
+											<PluginRef Id="4180247629"/>
+										</ShareSets>
+									</PluginRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="4181236001"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="100565543"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="164228589"/>
+										<MediaRef Id="171790908"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="308689948"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="371482060"/>
+										<MediaRef Id="456908891"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="641871783"/>
+										<MediaRef Id="669727401"/>
+										<MediaRef Id="683420123"/>
+										<MediaRef Id="697500728"/>
+										<MediaRef Id="700173289"/>
+										<MediaRef Id="728096959"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="889781194"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+										<MediaRef Id="950500140"/>
+										<MediaRef Id="982761123"/>
+										<MediaRef Id="1028996743"/>
+									</MediaRefs>
+									<PluginRefs>
+										<ShareSets>
+											<PluginRef Id="4180247629"/>
+										</ShareSets>
+									</PluginRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="0"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="4181236000"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="100565543"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="164228589"/>
+										<MediaRef Id="171790908"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="308689948"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="371482060"/>
+										<MediaRef Id="456908891"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="641871783"/>
+										<MediaRef Id="669727401"/>
+										<MediaRef Id="683420123"/>
+										<MediaRef Id="697500728"/>
+										<MediaRef Id="700173289"/>
+										<MediaRef Id="728096959"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="889781194"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+										<MediaRef Id="950500140"/>
+										<MediaRef Id="982761123"/>
+										<MediaRef Id="1028996743"/>
+									</MediaRefs>
+									<PluginRefs>
+										<ShareSets>
+											<PluginRef Id="4180247629"/>
+										</ShareSets>
+									</PluginRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+						<SwitchContainer>
+							<SwitchValue GroupType="State" GroupId="89505537" Id="94054856"/>
+							<Children>
+								<SwitchContainer>
+									<SwitchValue GroupType="Switch" GroupId="3306375003" Id="0"/>
+									<MediaRefs>
+										<MediaRef Id="98025499"/>
+										<MediaRef Id="147354166"/>
+										<MediaRef Id="225025945"/>
+										<MediaRef Id="301753419"/>
+										<MediaRef Id="333113516"/>
+										<MediaRef Id="337488364"/>
+										<MediaRef Id="441225545"/>
+										<MediaRef Id="464765837"/>
+										<MediaRef Id="525715025"/>
+										<MediaRef Id="593842645"/>
+										<MediaRef Id="730722411"/>
+										<MediaRef Id="833964323"/>
+										<MediaRef Id="901222953"/>
+										<MediaRef Id="918608989"/>
+									</MediaRefs>
+								</SwitchContainer>
+							</Children>
+						</SwitchContainer>
+					</SwitchContainers>
+					<ActionPostEvent>
+						<ActionPostEventEntry Id="3412868374" Name="unpause" ObjectPath="\Events\Default Work Unit\unpause"/>
+					</ActionPostEvent>
+					<ActionSetState>
+						<ActionSetStateEntry GroupId="89505537" Id="89505537" Name="Gameplay" ObjectPath="\States\Default Work Unit\Gameplay\Gameplay"/>
+					</ActionSetState>
+				</Event>
+				<Event Id="788884573" Name="Stop" ObjectPath="\Events\Default Work Unit\Stop" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+				<Event Id="3412868374" Name="unpause" ObjectPath="\Events\Default Work Unit\unpause" MaxAttenuation="0" DurationType="OneShot" DurationMin="0" DurationMax="0"/>
+			</Events>
+			<Busses>
+				<Bus Id="1482614907" Name="Effected Sounds" ObjectPath="\Busses\Default Work Unit\Master Audio Bus\Effected Sounds">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="1431265797"/>
+							<PluginRef Id="2038996943"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+				<Bus Id="3803692087" Name="Master Audio Bus" ObjectPath="\Busses\Default Work Unit\Master Audio Bus">
+					<PluginRefs>
+						<ShareSets>
+							<PluginRef Id="2258521792"/>
+							<PluginRef Id="3369903790"/>
+						</ShareSets>
+					</PluginRefs>
+				</Bus>
+			</Busses>
+			<GameParameters>
+				<GameParameter Id="1201445347" Name="PauseFilter" ObjectPath="\Game Parameters\TNM_SP24\PauseFilter"/>
+				<GameParameter Id="1763793220" Name="Line_Cleared_Multi" ObjectPath="\Game Parameters\TNM_SP24\Line_Cleared_Multi"/>
+				<GameParameter Id="4262211538" Name="Line_Cleared" ObjectPath="\Game Parameters\TNM_SP24\Line_Cleared"/>
+			</GameParameters>
+			<StateGroups>
+				<StateGroup Id="89505537" Name="Gameplay" ObjectPath="\States\Default Work Unit\Gameplay">
+					<States>
+						<State Id="89505537" Name="Gameplay" ObjectPath="\States\Default Work Unit\Gameplay\Gameplay"/>
+						<State Id="94054856" Name="Completed" ObjectPath="\States\Default Work Unit\Gameplay\Completed"/>
+						<State Id="748895195" Name="None" ObjectPath="\States\Default Work Unit\Gameplay\None"/>
+					</States>
+				</StateGroup>
+			</StateGroups>
+			<SwitchGroups>
+				<SwitchGroup Id="1217496515" Name="LineMultiple" ObjectPath="\Switches\TNM-sp24\LineMultiple">
+					<GameParameterRef Id="1763793220"/>
+					<Switches>
+						<Switch Id="1980385096" Name="LM_03" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_03"/>
+						<Switch Id="1980385097" Name="LM_02" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_02"/>
+						<Switch Id="1980385098" Name="LM_01" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_01"/>
+						<Switch Id="1980385103" Name="LM_04" ObjectPath="\Switches\TNM-sp24\LineMultiple\LM_04"/>
+					</Switches>
+				</SwitchGroup>
+				<SwitchGroup Id="3306375003" Name="Lines_Cleared" ObjectPath="\Switches\TNM-sp24\Lines_Cleared">
+					<GameParameterRef Id="4262211538"/>
+					<Switches>
+						<Switch Id="4181236000" Name="LC_3" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_3"/>
+						<Switch Id="4181236001" Name="LC_2" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_2"/>
+						<Switch Id="4181236002" Name="LC_1" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_1"/>
+						<Switch Id="4181236003" Name="LC_0" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_0"/>
+						<Switch Id="4181236007" Name="LC_4" ObjectPath="\Switches\TNM-sp24\Lines_Cleared\LC_4"/>
+					</Switches>
+				</SwitchGroup>
+			</SwitchGroups>
+			<Triggers>
+				<Trigger Id="104485862" Name="move_left" ObjectPath="\Triggers\TNM-SP24\move_left"/>
+				<Trigger Id="1302771492" Name="rotate" ObjectPath="\Triggers\TNM-SP24\rotate"/>
+				<Trigger Id="1434329938" Name="hard_drop" ObjectPath="\Triggers\TNM-SP24\hard_drop"/>
+				<Trigger Id="2120227613" Name="move_down" ObjectPath="\Triggers\TNM-SP24\move_down"/>
+				<Trigger Id="2156988709" Name="move_right" ObjectPath="\Triggers\TNM-SP24\move_right"/>
+				<Trigger Id="4262211538" Name="line_cleared" ObjectPath="\Triggers\TNM-SP24\line_cleared"/>
+			</Triggers>
+		</SoundBank>
+	</SoundBanks>
+	<FileHash>{6E7B3EBE-8F08-1F11-409A-0F8973BE4E62}</FileHash>
+</SoundBanksInfo>

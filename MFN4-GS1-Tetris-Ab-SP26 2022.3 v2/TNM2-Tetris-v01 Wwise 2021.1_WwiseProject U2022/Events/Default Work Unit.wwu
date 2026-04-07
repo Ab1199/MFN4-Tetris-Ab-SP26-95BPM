@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" SchemaVersion="133">
+	<Events>
+		<WorkUnit Name="Default Work Unit" ID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Start" ID="{80A416E9-5BFB-4B7B-92B3-9145A5E8D5BD}">
+					<ChildrenList>
+						<Action Name="" ID="{40236B1C-2A87-4A7D-BB3F-0F49F9A3708B}" ShortID="581817582">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CK" ID="{2E0CFCBB-8513-47C9-846D-3AA34665E44E}" WorkUnitID="{860B336D-F4BA-4F1B-A094-4DB66070F333}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{0F4920EE-B1DF-4909-B1DB-CE15EB05C4E4}" ShortID="15450986">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="41"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="unpause" ID="{3283A646-4620-48A1-AFB1-7892C24BD741}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{EEBF9360-BABA-4D74-BEF8-B59A7B071222}" ShortID="561329224">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Line_Cleared" ID="{1E7BC606-C786-48A1-9815-7C763DFA70D1}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{19A6948B-1DA0-4D28-8728-C96FE12379CE}" ShortID="65827708">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Gameplay" ID="{FFDA5022-6FC5-487C-A224-E80DDC233D12}" WorkUnitID="{FA73C7E8-E51F-468D-86BD-45AA517DCF9C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{55CBFCAD-A6AA-48F5-BED6-EB3B79D45B6F}" ShortID="421508882">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CK" ID="{2E0CFCBB-8513-47C9-846D-3AA34665E44E}" WorkUnitID="{860B336D-F4BA-4F1B-A094-4DB66070F333}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="move_left" ID="{D11AD166-E8F3-4F20-AF39-A3986332EBDD}">
+					<ChildrenList>
+						<Action Name="" ID="{7B0763D8-9011-4446-9C72-1F3952C32C03}" ShortID="805847380">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="move_left" ID="{3BA4F271-8F7A-46E8-8B54-D5E6B8AC8240}" WorkUnitID="{099E0256-8FE6-49F7-910E-D51DF0ACDFFB}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="move_right" ID="{5670271D-0C28-4C23-B52F-F290DB36B188}">
+					<ChildrenList>
+						<Action Name="" ID="{D5EF7D4B-DC9D-4148-96AD-D27BD004597C}" ShortID="368669950">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="move_right" ID="{415888C6-527B-4ACA-9F70-F7EFC8F8FD58}" WorkUnitID="{099E0256-8FE6-49F7-910E-D51DF0ACDFFB}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="rotate" ID="{F4B5EF63-30BF-4D37-80D9-2E90EF664E62}">
+					<ChildrenList>
+						<Action Name="" ID="{90ABD82C-70CB-42C2-8262-CB3F6CCDC112}" ShortID="654658402">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="rotate" ID="{09D7986D-9F6B-44B6-B471-18F96F78DA28}" WorkUnitID="{099E0256-8FE6-49F7-910E-D51DF0ACDFFB}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="hard_drop" ID="{AFF9E2DF-65EF-4962-BFA7-3ADB7DBFD7BF}">
+					<ChildrenList>
+						<Action Name="" ID="{400E6FC0-09A0-4929-8B4D-926E4D40D3CF}" ShortID="163790161">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="hard_drop" ID="{3F9E0E1A-2FF3-47E9-9AD8-D510F276F880}" WorkUnitID="{099E0256-8FE6-49F7-910E-D51DF0ACDFFB}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="line_cleared" ID="{0AFF0EB6-489F-45DC-8FA7-EB0226A2D880}">
+					<ChildrenList>
+						<Action Name="" ID="{23C6CE38-137F-4F26-BC71-DF012ABFF0D1}" ShortID="524226729">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="LIneCleared Stinger" ID="{69AF3ED9-01AD-413E-A4BB-E70988272381}" WorkUnitID="{DD9A0F56-2478-49AF-B653-9BCDBAC23E4D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+						<Action Name="" ID="{C358F313-FBFD-4C8A-859F-14E5AC8C9DC6}" ShortID="125464340">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="line_cleared" ID="{0E688C5F-11FD-42E7-9050-4F4EA5EB899E}" WorkUnitID="{099E0256-8FE6-49F7-910E-D51DF0ACDFFB}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="move_down" ID="{71BDDE0C-4510-46AB-A7D6-04A71DC5AEB2}">
+					<ChildrenList>
+						<Action Name="" ID="{0698A5D3-D40B-4920-B6EF-E6A5AA3D64A6}" ShortID="307663438">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="35"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="move_down" ID="{B40BD1D1-0F9F-4513-AC88-C95C520F08DB}" WorkUnitID="{099E0256-8FE6-49F7-910E-D51DF0ACDFFB}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="level_complete" ID="{4B360B52-60EF-455C-A657-13AC104791EA}">
+					<ChildrenList>
+						<Action Name="" ID="{B9369ED4-E8B4-4F16-8587-0B9C5FB6C353}" ShortID="351205375">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="22"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Completed" ID="{B601DECA-448C-4028-9D9B-0C04DD672082}" WorkUnitID="{FA73C7E8-E51F-468D-86BD-45AA517DCF9C}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="line_cleared_test" ID="{5C6F7177-845F-481D-A0B6-750F89F2A646}">
+					<ChildrenList>
+						<Action Name="" ID="{B999C242-A7E7-40A2-9742-6FEFF4855D01}" ShortID="571648026">
+							<PropertyList>
+								<Property Name="AbsoluteOrRelative" Type="int16" Value="1"/>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+								<Property Name="GameParameterValue" Type="Real64" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="Line_Cleared" ID="{1E7BC606-C786-48A1-9815-7C763DFA70D1}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="pause" ID="{8501870D-C856-4605-9BF1-F2A9994A7387}">
+					<ChildrenList>
+						<Action Name="" ID="{A10297D5-EB46-4DD1-BF05-5622D443ADDF}" ShortID="28597609">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+								<Property Name="FadeInCurve" Type="int16" Value="0"/>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+								<Property Name="GameParameterValue" Type="Real64" Value="100"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="PauseFilter" ID="{2E1D1005-564B-46C6-8A3B-AEA44EE866AD}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="unpause" ID="{3283A646-4620-48A1-AFB1-7892C24BD741}">
+					<ChildrenList>
+						<Action Name="" ID="{EAA31BDE-0925-4881-8076-5F33E5EC46DC}" ShortID="785143087">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="38"/>
+								<Property Name="FadeInCurve" Type="int16" Value="8"/>
+								<Property Name="FadeTime" Type="Real64" Value="1"/>
+								<Property Name="Scope" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="PauseFilter" ID="{2E1D1005-564B-46C6-8A3B-AEA44EE866AD}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop" ID="{B73C6195-21FA-4BBD-AAD8-3465BF01D0FD}">
+					<ChildrenList>
+						<Action Name="" ID="{A5C66C3E-78E8-440A-A3E9-F9325F166D35}" ShortID="818987849">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+								<Property Name="FadeTime" Type="Real64" Value="4"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="CK" ID="{2E0CFCBB-8513-47C9-846D-3AA34665E44E}" WorkUnitID="{860B336D-F4BA-4F1B-A094-4DB66070F333}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

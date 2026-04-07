@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C6A8D556-AB31-417D-BC94-5AD5047958A1}" SchemaVersion="133">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{C6A8D556-AB31-417D-BC94-5AD5047958A1}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{747801D4-3588-404C-A9A1-CE693EFEEAFC}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="line_cleared" ID="{0AFF0EB6-489F-45DC-8FA7-EB0226A2D880}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="move_down" ID="{71BDDE0C-4510-46AB-A7D6-04A71DC5AEB2}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Start" ID="{80A416E9-5BFB-4B7B-92B3-9145A5E8D5BD}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="0" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="hard_drop" ID="{AFF9E2DF-65EF-4962-BFA7-3ADB7DBFD7BF}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stinger-Move-Down" ID="{5E8A9BE6-1C36-4568-80D5-D87C4BF1CAB3}" WorkUnitID="{860B336D-F4BA-4F1B-A094-4DB66070F333}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="line_cleared_test" ID="{5C6F7177-845F-481D-A0B6-750F89F2A646}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="1" Y="2"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop" ID="{B73C6195-21FA-4BBD-AAD8-3465BF01D0FD}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="1" Y="3"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="line_cleared" ID="{0AFF0EB6-489F-45DC-8FA7-EB0226A2D880}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="level_complete" ID="{4B360B52-60EF-455C-A657-13AC104791EA}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="2" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="move_left" ID="{D11AD166-E8F3-4F20-AF39-A3986332EBDD}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="unpause" ID="{3283A646-4620-48A1-AFB1-7892C24BD741}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="3" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="move_right" ID="{5670271D-0C28-4C23-B52F-F290DB36B188}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="4" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="pause" ID="{8501870D-C856-4605-9BF1-F2A9994A7387}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="4" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="rotate" ID="{F4B5EF63-30BF-4D37-80D9-2E90EF664E62}" WorkUnitID="{E8F42F31-3FC0-466A-BCAE-6AD409F07591}"/>
+							<Position X="5" Y="0"/>
+						</Module>
+					</ModuleList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{82BC88E8-146F-4D92-8023-85012E91927C}" SchemaVersion="133">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{82BC88E8-146F-4D92-8023-85012E91927C}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice">
+							<ObjectRef Name="System" ID="{65B4C257-61F2-42DA-862F-5F6B3CB1387B}" WorkUnitID="{0484BC6B-7652-4470-A36B-0E278A829BE8}"/>
+						</Reference>
+						
+						
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="Effected Sounds" ID="{568C1DD5-BF4A-4FDD-8EA1-E0BCB3773259}">
+							<ReferenceList>
+								
+								
+							</ReferenceList>
+							<ObjectLists><ObjectList Name="Effects"><EffectSlot Name="" ID="{516A782E-E9B6-4064-A6CF-C37BC04B6E1D}"><ReferenceList><Reference Name="Effect" PluginName="Wwise Pitch Shifter" CompanyID="0" PluginID="136" PluginType="3">
+									<ObjectRef Name="Monsterize" ID="{99F80B38-1C45-42CE-9BCD-E94F3885DCAA}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+								</Reference></ReferenceList></EffectSlot><EffectSlot Name="" ID="{EC17A3B8-7F70-448C-A65F-1C07B43B73EC}"><ReferenceList><Reference Name="Effect" PluginName="Wwise RoomVerb" CompanyID="0" PluginID="118" PluginType="3">
+									<ObjectRef Name="Plate_Sizzle" ID="{D4A5BBF1-6A59-47A7-BB97-E7695900B72F}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+								</Reference></ReferenceList></EffectSlot></ObjectList></ObjectLists>
+						</Bus>
+					</ChildrenList>
+					<ObjectLists><ObjectList Name="Effects"><EffectSlot Name="" ID="{6CEC61F0-7DE9-45AD-96B4-54A346C5F5AF}"><ReferenceList><Reference Name="Effect" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+							<ObjectRef Name="Pause_EQ" ID="{3CDBF9C3-54AD-4585-A835-87FF8587AF2E}" WorkUnitID="{66BF46BA-58A8-4B7A-894A-9E31FBB17C55}"/>
+						</Reference></ReferenceList></EffectSlot><EffectSlot Name="" ID="{7F4C8381-260E-4A1F-A3BB-EA33F1DADFAD}"><ReferenceList><Reference Name="Effect" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+							<ObjectRef Name="Brick_Wall_Minus_1dB_Peak_Slow_Release" ID="{9FB8DC2B-7F1C-4E4E-8FA5-50872652D2DD}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+						</Reference></ReferenceList></EffectSlot></ObjectList></ObjectLists>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

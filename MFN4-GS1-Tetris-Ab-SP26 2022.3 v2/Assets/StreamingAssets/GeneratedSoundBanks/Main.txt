@@ -1,0 +1,85 @@
+Event	ID	Name			Wwise Object Path	Notes
+	104485862	move_left			\Default Work Unit\move_left	
+	1281810935	Start			\Default Work Unit\Start	
+	1302771492	rotate			\Default Work Unit\rotate	
+	1434329938	hard_drop			\Default Work Unit\hard_drop	
+	2120227613	move_down			\Default Work Unit\move_down	
+	2156988709	move_right			\Default Work Unit\move_right	
+	3736098925	level_complete			\Default Work Unit\level_complete	
+	4262211538	line_cleared			\Default Work Unit\line_cleared	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	1217496515	LineMultiple			\TNM-sp24\LineMultiple	
+	3306375003	Lines_Cleared			\TNM-sp24\Lines_Cleared	
+
+Switch	ID	Name	Switch Group			Notes
+	1980385096	LM_03	LineMultiple			
+	1980385097	LM_02	LineMultiple			
+	1980385098	LM_01	LineMultiple			
+	1980385103	LM_04	LineMultiple			
+	4181236000	LC_3	Lines_Cleared			
+	4181236001	LC_2	Lines_Cleared			
+	4181236002	LC_1	Lines_Cleared			
+	4181236003	LC_0	Lines_Cleared			
+	4181236007	LC_4	Lines_Cleared			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	89505537	Gameplay			\Default Work Unit\Gameplay	
+
+State	ID	Name	State Group			Notes
+	89505537	Gameplay	Gameplay			
+	94054856	Completed	Gameplay			
+	748895195	None	Gameplay			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1763793220	Line_Cleared_Multi			\TNM_SP24\Line_Cleared_Multi	
+	4262211538	Line_Cleared			\TNM_SP24\Line_Cleared	
+
+Trigger	ID	Name			Wwise Object Path	Notes
+	104485862	move_left			\TNM-SP24\move_left	
+	1302771492	rotate			\TNM-SP24\rotate	
+	1434329938	hard_drop			\TNM-SP24\hard_drop	
+	2120227613	move_down			\TNM-SP24\move_down	
+	2156988709	move_right			\TNM-SP24\move_right	
+	4262211538	line_cleared			\TNM-SP24\line_cleared	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	1482614907	Effected Sounds			\Default Work Unit\Master Audio Bus\Effected Sounds	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1431265797	Monsterize	Wwise Pitch Shifter			
+	2038996943	Plate_Sizzle	Wwise RoomVerb			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	67253447	Rhodes	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MFN4-SP24-TET-Rhodes-Chord-03_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		616752
+	81110922	Layer03	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MUS-Quest-Loop-Layer03_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop\Layer03		2731480
+	95856705	Line Down	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\PM_POS_FUJI_MKH8040_49 Camera, shutter speed, dial, rotary_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Move-Down\Line Down		97720
+	107934074	Rhodes	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MFN4-SP24-TET-Rhodes-Chord-02_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		463764
+	175612355	04-1	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Piano_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\04-1		7889100
+	184883857	02-1	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Layer-Pad_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\02-1		7889100
+	186638679	05-1	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-PiaBass-01_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\05-1		7889100
+	188110022	03-1	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-MUS-Quest-Loop-Layer03_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\03-1		7889100
+	220490811	1	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\ds_china_1228CDCA.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\1		349148
+	244647645	ds_kick_big_amb	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\ds_kick_big_amb -01_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Hard-Drop\ds_kick_big_amb		415552
+	390252216	01	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Layer01-Tune_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\01		7889100
+	392001094	Layer02	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MFN306-RPG-CK-Night-Loop-124bpm-v1_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop\Layer02		2731480
+	410706968	08	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Burlap_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\08		7889100
+	442698993	Marimba_p_G3	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Marimba_p_G3_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Stinger-Move-Left\Marimba_p_G3		931456
+	474612100	Layer01	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MUS-Quest-Loop-Layer01_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop\Layer01		2731480
+	475692966	Vox Samples	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\SFX-TET-LineClear4-rev2-01_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\LinesCleared\Vox Samples		836192
+	561396798	08-1	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Denim_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\08-1		7889100
+	576839839	Rhodes	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MFN4-SP24-TET-Rhodes-Chord-01_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		410636
+	633044353	06	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-MUS-Quest-Loop-Layer05-PercA_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\06		7889100
+	690254163	Layer04	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MUS-Quest-Loop-Layer05-PercA_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop\Layer04		2731480
+	754079754	10	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Bass_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\10		7889100
+	777821602	4	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\ds_china_845B1BEC.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\4		984624
+	824824087	Drums	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Drums_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\Drums		7889100
+	887619752	09B	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Pia Chords B_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\09B		7889100
+	901192400	Rhodes	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\MFN4-SP24-TET-Rhodes-Chord-04_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\Stinger-Rotate\Rhodes		641820
+	945585764	Marimba_p_G3	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Marimba_p_C3_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Stinger-Move-Left\Marimba_p_G3		940864
+	948428810	2	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\ds_china_47658CA0.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\2		500180
+	961438203	Vox Samples	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\SFX-Tet-LineClear-rev_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\LinesCleared\Vox Samples		2972968
+	969611478	3	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\ds_china_7D43C525.wem		\Actor-Mixer Hierarchy\TNMSP24\LIneCleared Stinger\3		534376
+	998514986	09	C:\Users\Chris\Documents\GIT\MFN-SP24\TETRIS\MFN4-Tetris-SL\TNM2-Tetris-v01 Wwise 2021.1_WwiseProject\.cache\Mac\SFX\Tetris new-Pia Chords A_D79FB2B7.wem		\Interactive Music Hierarchy\TNMSP24\CK\Gameloop_00\Loop_02\09		7889100
+

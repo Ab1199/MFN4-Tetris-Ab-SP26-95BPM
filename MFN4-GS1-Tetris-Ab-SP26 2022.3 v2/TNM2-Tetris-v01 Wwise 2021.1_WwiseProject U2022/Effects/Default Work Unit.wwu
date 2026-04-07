@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{66BF46BA-58A8-4B7A-894A-9E31FBB17C55}" SchemaVersion="133">
+	<Effects>
+		<WorkUnit Name="Default Work Unit" ID="{66BF46BA-58A8-4B7A-894A-9E31FBB17C55}" PersistMode="Standalone">
+			<ChildrenList>
+				<Effect Name="New_Wwise_Parametric_EQ" ID="{8ABFFC7E-D886-40C3-A234-13914403D8D5}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FrequencyBand1" Type="Real32" Value="203"/>
+						<Property Name="FrequencyBand3" Type="Real32" Value="978"/>
+						<Property Name="GainBand1" Type="Real32" Value="-7"/>
+						<Property Name="GainBand3" Type="Real32" Value="8"/>
+					</PropertyList>
+				</Effect>
+				<Effect Name="Pause_EQ" ID="{3CDBF9C3-54AD-4585-A835-87FF8587AF2E}" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+					<PropertyList>
+						<Property Name="FilterTypeBand1" Type="int32" Value="0"/>
+						<Property Name="FrequencyBand1" Type="Real32" Value="433"/>
+						<Property Name="FrequencyBand2" Type="Real32" Value="419"/>
+						<Property Name="GainBand2" Type="Real32" Value="6"/>
+					</PropertyList>
+					<StateInfo>
+						<StatePropertyList>
+							<Property Name="GainBand1"/>
+							<Property Name="GainBand2"/>
+							<Property Name="GainBand3"/>
+							<Property Name="OutputLevel"/>
+						</StatePropertyList>
+					</StateInfo>
+					<ObjectLists>
+						<ObjectList Name="RTPC">
+							<RTPC Name="" ID="{DF9261C0-167A-4B0D-A857-72F756E6FBFB}" ShortID="143142920">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="FrequencyBand1"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="PauseFilter" ID="{2E1D1005-564B-46C6-8A3B-AEA44EE866AD}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{87C0CF9C-A9B4-4E20-A482-67842DF516E0}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="5"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>20000</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>100</XPos>
+														<YPos>201.96855</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+							<RTPC Name="" ID="{8B4B8419-C2DE-415A-A836-70179DF067E5}" ShortID="272694108">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="FrequencyBand2"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="PauseFilter" ID="{2E1D1005-564B-46C6-8A3B-AEA44EE866AD}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{1B0945F2-679F-4818-8FBF-D5345831882E}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="5"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>20000</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>100</XPos>
+														<YPos>280.6344</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+							<RTPC Name="" ID="{93DA8106-B389-41F0-9319-BF56EBDF9E56}" ShortID="608291584">
+								<PropertyList>
+									<Property Name="PropertyName" Type="string" Value="GainBand2"/>
+								</PropertyList>
+								<ReferenceList>
+									<Reference Name="ControlInput">
+										<ObjectRef Name="PauseFilter" ID="{2E1D1005-564B-46C6-8A3B-AEA44EE866AD}" WorkUnitID="{C7FF51C3-A9D5-44CF-8ED5-40EE82E8681D}"/>
+									</Reference>
+									<Reference Name="Curve">
+										<Custom>
+											<Curve Name="" ID="{8E308EA7-038E-4039-94C2-90E31979C559}">
+												<PropertyList>
+													<Property Name="Flags" Type="int32" Value="3"/>
+												</PropertyList>
+												<PointList>
+													<Point>
+														<XPos>0</XPos>
+														<YPos>0.03888</YPos>
+														<Flags>5</Flags>
+													</Point>
+													<Point>
+														<XPos>34.51865</XPos>
+														<YPos>2.8444</YPos>
+														<Flags>0</Flags>
+													</Point>
+													<Point>
+														<XPos>70.51171</XPos>
+														<YPos>3.93533</YPos>
+														<Flags>0</Flags>
+													</Point>
+													<Point>
+														<XPos>100</XPos>
+														<YPos>4.41416</YPos>
+														<Flags>37</Flags>
+													</Point>
+												</PointList>
+											</Curve>
+										</Custom>
+									</Reference>
+								</ReferenceList>
+							</RTPC>
+						</ObjectList>
+					</ObjectLists>
+				</Effect>
+			</ChildrenList>
+		</WorkUnit>
+	</Effects>
+</WwiseDocument>

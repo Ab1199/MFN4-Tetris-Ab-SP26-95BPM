@@ -1,0 +1,96 @@
+Event	ID	Name			Wwise Object Path	Notes
+	104485862	move_left			\Default Work Unit\move_left	
+	788884573	Stop			\Default Work Unit\Stop	
+	1281810935	Start			\Default Work Unit\Start	
+	1302771492	rotate			\Default Work Unit\rotate	
+	1434329938	hard_drop			\Default Work Unit\hard_drop	
+	2120227613	move_down			\Default Work Unit\move_down	
+	2156988709	move_right			\Default Work Unit\move_right	
+	3092587493	pause			\Default Work Unit\pause	
+	3412868374	unpause			\Default Work Unit\unpause	
+	3736098925	level_complete			\Default Work Unit\level_complete	
+	4262211538	line_cleared			\Default Work Unit\line_cleared	
+
+Switch Group	ID	Name			Wwise Object Path	Notes
+	1217496515	LineMultiple			\TNM-sp24\LineMultiple	
+	3306375003	Lines_Cleared			\TNM-sp24\Lines_Cleared	
+
+Switch	ID	Name	Switch Group			Notes
+	1980385096	LM_03	LineMultiple			
+	1980385097	LM_02	LineMultiple			
+	1980385098	LM_01	LineMultiple			
+	1980385103	LM_04	LineMultiple			
+	4181236000	LC_3	Lines_Cleared			
+	4181236001	LC_2	Lines_Cleared			
+	4181236002	LC_1	Lines_Cleared			
+	4181236003	LC_0	Lines_Cleared			
+	4181236007	LC_4	Lines_Cleared			
+
+State Group	ID	Name			Wwise Object Path	Notes
+	89505537	Gameplay			\Default Work Unit\Gameplay	
+
+State	ID	Name	State Group			Notes
+	89505537	Gameplay	Gameplay			
+	94054856	Completed	Gameplay			
+	748895195	None	Gameplay			
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	1201445347	PauseFilter			\TNM_SP24\PauseFilter	
+	1763793220	Line_Cleared_Multi			\TNM_SP24\Line_Cleared_Multi	
+	4262211538	Line_Cleared			\TNM_SP24\Line_Cleared	
+
+Trigger	ID	Name			Wwise Object Path	Notes
+	104485862	move_left			\TNM-SP24\move_left	
+	1302771492	rotate			\TNM-SP24\rotate	
+	1434329938	hard_drop			\TNM-SP24\hard_drop	
+	2120227613	move_down			\TNM-SP24\move_down	
+	2156988709	move_right			\TNM-SP24\move_right	
+	4262211538	line_cleared			\TNM-SP24\line_cleared	
+
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	1482614907	Effected Sounds			\Default Work Unit\Master Audio Bus\Effected Sounds	
+	3803692087	Master Audio Bus			\Default Work Unit\Master Audio Bus	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1431265797	Monsterize	Wwise Pitch Shifter			
+	2038996943	Plate_Sizzle	Wwise RoomVerb			
+	2258521792	Brick_Wall_Minus_1dB_Peak_Slow_Release	Wwise Peak Limiter			
+	3369903790	Pause_EQ	Wwise Parametric EQ			
+	4180247629	New_Wwise_Parametric_EQ	Wwise Parametric EQ			
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	98025499	Marimba_p_G3	.cache\0C\{0C61569F-5A3D-A1B0-0994-F48428172F9D}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Stinger-Move-Right\Marimba_p_G3		169461
+	100565543	05 Pia Bass	.cache\24\{243DE5B5-21B3-91AC-8741-6B66C885282C}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\05 Pia Bass		938047
+	147354166	Vox Samples	.cache\E9\{E96369FE-9686-D309-A28F-38970314E90E}.wem		\Containers\Music (Migrated)\TNMSP24\LinesCleared\Vox Samples		61206
+	164228589	MainLoop	.cache\DC\{DC58C4E6-BA06-EE39-7ADD-B303A566A208}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v2\MainLoop		1228079
+	171790908	Layer2	.cache\0B\{0BBA4592-96B8-71AD-0A70-4C635FF4C8F3}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v2\Layer2		1209758
+	220490812	1	.cache\76\{76A2E9A0-75F3-DC78-5403-2509486E1D2E}.wem		\Containers\TNMSP24\LIneCleared Stinger\1		55539
+	225025945	ds_kick_big_amb	.cache\0E\{0E2EF0A2-01CB-21F7-77FA-79C884433C9B}.wem		\Containers\Music (Migrated)\TNMSP24\Stinger-Hard-Drop\ds_kick_big_amb		64636
+	301753419	Vox Samples	.cache\8E\{8E2FCBCA-FBE0-A030-1F95-FDB48B6CB300}.wem		\Containers\Music (Migrated)\TNMSP24\LinesCleared\Vox Samples		61347
+	308689948	06B Perc Burlap	.cache\B7\{B7441E6B-0A1A-2F37-1C73-739F291AC031}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\06B Perc Burlap		986337
+	333113516	01	.cache\9B\{9BDA7326-318E-531E-6AF3-08CCC481CCFB}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Win\Win Intro v2\01		884380
+	337488364	Rhodes	.cache\D5\{D56A628E-8F0C-7B6C-8D09-0D35486B4D17}.wem		\Containers\Music (Migrated)\TNMSP24\Stinger-Rotate\Rhodes		76990
+	371482060	03 Mallet Motor	.cache\7B\{7B6608A5-3444-668D-C3FF-2F5F511CA120}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\03 Mallet Motor		375635
+	441225545	01	.cache\DD\{DDEB1BDA-580D-40E1-5064-F7E97EBDCE3B}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Win\Win Loop v2\01		305184
+	456908891	07 Pia Chords A	.cache\01\{016F8B09-F560-A941-9393-31334AD6E123}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\07 Pia Chords A		962391
+	464765837	Rhodes	.cache\89\{89390756-0366-D1F5-92E8-947717B06FF4}.wem		\Containers\Music (Migrated)\TNMSP24\Stinger-Rotate\Rhodes		56754
+	525715025	Rhodes	.cache\9C\{9C5601BC-8913-5D81-B783-274EEBC1AA4B}.wem		\Containers\Music (Migrated)\TNMSP24\Stinger-Rotate\Rhodes		63598
+	593842645	Vox Samples	.cache\41\{4142877A-2CBB-2CE7-0AC3-1E1C11579465}.wem		\Containers\Music (Migrated)\TNMSP24\LinesCleared\Vox Samples		66767
+	641871783	06B Perc - Denim	.cache\0D\{0D65EF48-7D19-92C4-7641-96AA5AB69016}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\06B Perc - Denim		1140831
+	669727401	Layer3	.cache\41\{41770C22-44A8-56E2-9282-0DBD2A4DAEFA}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v2\Layer3		1361961
+	683420123	01-Tune	.cache\26\{26E5F217-2631-E82D-54F5-4EB9BC1897CC}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\01-Tune		389253
+	697500728	02 - Pad	.cache\3F\{3F604F25-2D40-F8A3-84C4-7D358648D2BE}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\02 - Pad		368273
+	700173289	Layer1	.cache\DE\{DE11D687-145E-5D78-06FF-E5B3452FAADD}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v2\Layer1		1412471
+	728096959	04 Bouncy Piano	.cache\93\{933DF6F1-B499-506C-906E-4E76A9BE2BDE}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\04 Bouncy Piano		914714
+	730722411	01	.cache\4A\{4A4BAA72-2CD8-68F2-82A8-995A1C1FF3DA}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Win\Win Intro v2\01		212634
+	777821603	2	.cache\D1\{D1BCF47D-CF14-FEF3-8882-44C6BA21C13A}.wem		\Containers\TNMSP24\LIneCleared Stinger\2		76210
+	833964323	Rhodes	.cache\1B\{1BA64845-87DE-D2C7-5CAF-00BF321C0BDB}.wem		\Containers\Music (Migrated)\TNMSP24\Stinger-Rotate\Rhodes		53349
+	889781194	Layer4	.cache\23\{23D1E20E-C8A9-199D-419B-6758D080B7C8}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v2\Layer4		1734710
+	901222953	Vox Samples	.cache\EB\{EBCD23A5-D9FC-E2FF-431D-8A3D9407F43E}.wem		\Containers\Music (Migrated)\TNMSP24\LinesCleared\Vox Samples		61063
+	918608989	Line Down	.cache\BD\{BD11301A-F3F3-9098-EC63-4C83470F5213}.wem		\Containers\Music (Migrated)\TNMSP24\Stinger-Move-Down\Line Down		111111
+	948428811	3	.cache\7E\{7EC57967-8868-A60A-FF49-062056FDC02B}.wem		\Containers\TNMSP24\LIneCleared Stinger\3		79815
+	950500140	07 Pia Chords B	.cache\6F\{6F1CD39D-D23F-0181-6652-8F3265416C6E}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\07 Pia Chords B		845684
+	969611479	4	.cache\82\{828BEF92-8391-4944-774F-F50DA58C70E4}.wem		\Containers\TNMSP24\LIneCleared Stinger\4		139281
+	982761123	06A Sticky Perc	.cache\AA\{AA140668-7630-4D8C-6B5D-C79C5812F25A}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v1-OLD\06A Sticky Perc		523974
+	1028996743	Layer5	.cache\AD\{AD611E73-71B5-4A80-FC9C-3DAE9EA5E01C}.wem		\Containers\Music (Migrated)\TNMSP24\CK\Gameloop_00\Loop-v2\Layer5		1378373
+
